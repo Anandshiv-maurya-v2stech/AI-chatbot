@@ -1,0 +1,18 @@
+<div class="container">
+    
+    <div class="box-container">
+        <h1>DeepSeek V3 (free)</h1>
+    </div>
+    
+    <div class="media-container">
+        <div class="title">
+            <img src="../assets/icon.jpg" alt="" srcset="">
+            <h1>DeepSeek V3 AI</h1>
+        </div>
+
+        <div class="chats">
+            <div class="chat-box"><div class="chat-fields" *ngFor="let messages of chats" [ngClass]="{'active-style': isActive, 'inactive-style': isActive}"> {{messages.text}} </div></div>
+            <div class="input-box"><input type="text" [(ngModel)]="textContent" placeholder="enter text" #inputText /> <button (click)="onClick()">send</button> </div>
+        </div>
+    </div>
+</div>
